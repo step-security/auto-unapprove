@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "RotemK1/auto-unapprove",
+    "synced_tag": "v1.0.2",
+    "synced_commit": "fa569e9d9c6aa78e54c1e0fc8c8892e2773681ee",
+    "archived": false
+  }
+}
